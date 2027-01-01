@@ -7,7 +7,7 @@ A hands-on, from-scratch PyTorch tutorial on **Concept Bottleneck Models (CBMs)*
 
 The notebook explains the maths in Markdown cells next to the code. It shows a CBM working, then breaks it on purpose, so you see both what the method can do and where it fails.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/<your-repo-name>/blob/main/CBM_Tutorial_MedMNIST.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rudro12356/Concept_Bottleneck_Models_Tutorial/blob/main/CBM_Tutorial_MedMNIST.ipynb)
 
 ---
 
