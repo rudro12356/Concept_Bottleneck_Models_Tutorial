@@ -9,8 +9,6 @@ The notebook explains the maths in Markdown cells next to the code. It shows a C
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/<your-repo-name>/blob/main/CBM_Tutorial_MedMNIST.ipynb)
 
-> Replace `<your-github-username>/<your-repo-name>` in the badge link (here and at the top of the notebook) after you push.
-
 ---
 
 ## What you will learn
@@ -136,7 +134,7 @@ Tutorial written by RokunuzJahan Rudro, with drafting and code assistance from C
 ### How to cite this tutorial
 ```bibtex
 @misc{cbm_medmnist_tutorial_2026,
-  author       = {RokunuzJahan Rudro},
+  author       = {Rokunuzjahan Rudro},
   title        = {Concept Bottleneck Models, inside and out: a tutorial on PathMNIST and TissueMNIST},
   year         = {2026},
   howpublished = {\url{https://github.com/<your-github-username>/<your-repo-name>}},
